@@ -1,0 +1,36 @@
+/* style.css
+ * Penyesuaian tampilan kecil di atas Bootstrap 5 default,
+ * agar warna & spacing konsisten dengan branding LaptopKu.
+ */
+
+:root {
+    --laptopku-primary: #2b5fff;
+    --laptopku-dark: #1a1a2e;
+}
+
+#laptopku-katalog h2 {
+    color: var(--laptopku-dark);
+}
+
+#laptopku-katalog .card {
+    transition: transform 0.15s ease-in-out;
+    border: 1px solid #e5e7eb;
+}
+
+#laptopku-katalog .card:hover {
+    transform: translateY(-4px);
+}
+
+#form-filter-laptop {
+    border-color: #d0d7ff !important;
+}
+
+.btn-primary {
+    background-color: var(--laptopku-primary);
+    border-color: var(--laptopku-primary);
+}
+
+.btn-primary:hover {
+    background-color: #1e46cc;
+    border-color: #1e46cc;
+}

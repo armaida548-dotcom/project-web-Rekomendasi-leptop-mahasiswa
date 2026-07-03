@@ -1,0 +1,16 @@
+# WordPress core (jika di-develop di dalam instalasi WP penuh)
+wp-admin/
+wp-includes/
+wp-config.php
+*.log
+
+# Dependency & cache
+node_modules/
+vendor/
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
